@@ -2,8 +2,8 @@ Se interessou pelo projeto é quer ajudar, fique a vontade, sua ajuda vai ser be
 
 Você pode colaborar de duas formas no ebook:
 
-* fork/pull request do projeto
+* fork/pull request
 
 
 
-* como um colaborador
+* colaborador
