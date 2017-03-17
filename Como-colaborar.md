@@ -1,4 +1,4 @@
-Se interessou pelo projeto é que ajudar, fique a vontade, sua ajuda vai ser bem vinda.
+Se interessou pelo projeto é quer ajudar, fique a vontade, sua ajuda vai ser bem vinda.
 
 Você pode colaborar de duas formas no ebook:
 
